@@ -1,0 +1,16 @@
+C:\levano17\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.exe
+C:\levano17\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.deps.json
+C:\levano17\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.runtimeconfig.json
+C:\levano17\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.dll
+C:\levano17\WinFormsApp1\bin\Debug\net8.0-windows\WinFormsApp1.pdb
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.Form1.resources
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.GenerateResource.cache
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfoInputs.cache
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.AssemblyInfo.cs
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.csproj.CoreCompileInputs.cache
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.dll
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\refint\WinFormsApp1.dll
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.pdb
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\WinFormsApp1.genruntimeconfig.cache
+C:\levano17\WinFormsApp1\obj\Debug\net8.0-windows\ref\WinFormsApp1.dll
